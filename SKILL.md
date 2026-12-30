@@ -1,7 +1,7 @@
 ---
 name: avto-carousel-story-designer
 description: "Веди читателя от вопроса к действию через последовательность понятных карточек."
-license: "AutoStudio.io | AS45-98364439F2BE9522812A | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-98364439F2BE9522812A | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Дизайнер карточных историй
 Веди читателя от вопроса к действию через последовательность понятных карточек.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-98364439F2BE9522812A | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-98364439F2BE9522812A · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.

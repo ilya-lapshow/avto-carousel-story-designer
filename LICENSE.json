@@ -1,7 +1,7 @@
 {
   "id": "AS45-98364439F2BE9522812A",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Дизайнер карточных историй",
   "agent": "avto-carousel-story-designer",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "e811b3ffc9958ef879855bf1b616fb88ae89d375f5561f25c58abcca5f87221c"
+  "licensee": "public",
+  "terms_sha256": "866f3861a7cd328d69eb1aa597dc09f841abfa1b285faa6cf67be9e2cc6c7aa0",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
